@@ -3,7 +3,7 @@ The aim of this project is improving the content analysis of ancient texts and b
 ![WORDCLUD](https://user-images.githubusercontent.com/43270094/65960891-4d591380-e40a-11e9-8fce-331950f18abe.jpg)
 
 In this repository, you can find a refined named entity recognition (NER) model using spaCy which can annotate these labels:
-
+<ul>
 <li>LONG: The longitude and Coordinate in Different Formats<li> 
 <li>PARA: Numerical Parameters<li> 
 <li>ASTR:Astronomical Names<li> 
@@ -12,6 +12,7 @@ In this repository, you can find a refined named entity recognition (NER) model 
 <li>STAR: Stars's Names </li>
 <li>PLAN: Planet's Names </li>
 <li>NAME: Names of People and Places </li>
+</ul>
  
 
 
