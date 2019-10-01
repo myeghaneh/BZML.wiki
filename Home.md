@@ -1,6 +1,6 @@
 The aim of this project is improving the content analysis of ancient texts and books. We have used different state of the art machine learning and deep learning approach for this aim.  
 
-![word2](https://user-images.githubusercontent.com/43270094/65960729-f81d0200-e409-11e9-923d-05096203a602.png)
+![WORDCLUD](https://user-images.githubusercontent.com/43270094/65960891-4d591380-e40a-11e9-8fce-331950f18abe.jpg)
 
 In this repository, you can find a refined named entity recognition (NER) model using spaCy which can annotate these labels:
 
