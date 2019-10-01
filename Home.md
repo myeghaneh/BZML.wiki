@@ -16,4 +16,4 @@ In this repository, you can find a refined named entity recognition (NER) model 
  
 
 
-Moreover, you can find the classification of observational in kepler"s book Astronomia nova using state of the art machine learning methods and NER.
+Moreover, you can find the automatic classification of observational sentences in Kepler's book "Astronomia nova" using state of the art machine learning methods and NER.
