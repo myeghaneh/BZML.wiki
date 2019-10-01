@@ -1,7 +1,4 @@
 The aim of this project is improving the content analysis of ancient texts and books. We have used different state of the art machine learning and deep learning approach for this aim.  
-
-![WORDCLUD](https://user-images.githubusercontent.com/43270094/65960891-4d591380-e40a-11e9-8fce-331950f18abe.jpg)
-
 In this repository, you can find a refined named entity recognition (NER) model using spaCy which can annotate these labels:
 <ul>
 <li>LONG: The longitude and Coordinate in Different Formats</li> 
@@ -18,3 +15,4 @@ In this repository, you can find a refined named entity recognition (NER) model 
 
 
 Moreover, you can find the automatic classification of observational sentences in Kepler's book "Astronomia nova" using state of the art machine learning methods and NER.
+![WORDCLUD](https://user-images.githubusercontent.com/43270094/65960891-4d591380-e40a-11e9-8fce-331950f18abe.jpg)
